@@ -4,19 +4,19 @@ import java.util.Scanner;
 
 class Bill {
     void showName(String name) {
-        System.out.println(name);
+        System.out.println("Customer Name: " + name);
     }
 
     void customerBill(int bill1) {
-        System.out.println(bill1);
+        System.out.println("First Bill: " + bill1);
     }
 
     void customerBill(int bill1, int bill2) {
-        System.out.println(bill1 + bill2);
+        System.out.println("Second Bill: " + bill1 + bill2);
     }
 
     void customerBill(int bill1, int bill2, int bill3) {
-        System.out.println(bill1 + bill2 + bill3);
+        System.out.println("Third Bill" + bill1 + bill2 + bill3);
     }
 }
 
@@ -33,5 +33,7 @@ public class Restaurant {
         b.customerBill(bill1);
         b.customerBill(bill2);
         b.customerBill(bill3);
+
+        sc.close();
     }
 }

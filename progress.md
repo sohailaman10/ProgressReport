@@ -12,7 +12,7 @@ Track daily learning progress, wins, and blockers here.
 | 02  |   2-12-26   |  UserInputs       |✅ Done  |      |
 | 03  |   3-12-26   |  Basic of OOPs    |✅ Done  |      |
 | 04  |   4-12-26   |  Pattern          |✅ Done  |      |
-| 05  |      |                | ⬜ Pending | |
+| 05  |     |                | ✅ Done | |
 
 ---
 

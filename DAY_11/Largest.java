@@ -1,7 +1,5 @@
 package DAY_11;
 
-import java.util.*;
-
 public class Largest {
     static int larger(int[] number) {
         int Maxnumber = Integer.MIN_VALUE;

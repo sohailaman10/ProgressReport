@@ -33,6 +33,7 @@ class Student {
         System.out.println("Subject 3: " + marks3);
         System.out.println("Total Marks: " + cal());
         System.out.println("Average marks: " + avg());
+        System.out.println("Hello world");
     }
 }
 

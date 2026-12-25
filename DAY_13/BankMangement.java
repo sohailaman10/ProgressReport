@@ -56,6 +56,7 @@ public class BankMangement {
         System.out.print("Enter Initial Balance: ");
         double balance = sc.nextDouble();
         System.out.println("Sohail aman");
+        System.out.println("Sohail aman");
 
         BankAccount b = new BankAccount(accNo, name, balance);
 

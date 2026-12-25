@@ -23,6 +23,7 @@ class Employee {
         System.out.println("Employee salary: " + salary);
         System.out.println("Anual salary: " + Anual());
         System.out.println("Sohail aman");
+        System.out.println("HELLO MY DEAR welcome");
     }
 
 }

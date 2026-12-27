@@ -20,6 +20,7 @@ class BankAccount {
             System.out.println("Amount deposited successfully!");
         } else {
             System.out.println("Invalid deposit amount");
+            System.out.println("Your number is wrong try to coorect the number");
         }
     }
 

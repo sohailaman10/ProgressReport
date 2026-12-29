@@ -6,5 +6,6 @@ public class Divisble {
         int res = num / 2;
 
         System.out.println("Divisble by 2: " + res);
+        System.out.println("SOhail Aman");
     }
 }

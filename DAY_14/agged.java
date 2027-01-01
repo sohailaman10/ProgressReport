@@ -11,8 +11,8 @@ public class agged {
         a[1] = new int[3];
         a[2] = new int[6];
 
-        // Input
         System.out.println("Enter array elements:");
+        System.out.println("Enter the number At only once to excute the program");
 
         for (int i = 0; i < a.length; i++) {
             for (int j = 0; j < a[i].length; j++) {
